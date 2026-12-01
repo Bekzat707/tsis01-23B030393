@@ -1,1 +1,31 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh / Russian / English on every main page,high,1
+FR-02,FR,,Switching language updates all visible text and the html lang attribute,high,1
+FR-03,FR,,Home page shows a short introduction and the session-style navigation,high,1
+FR-04,FR,,Education section shows KBTU / major / previous high school,high,1
+FR-05,FR,,Subjects section lists completed subjects with accurate short descriptions,medium,1
+FR-06,FR,,Activities section shows training hobby / achievements / extracurricular activities,medium,1
+FR-07,FR,,Projects section shows projects with links only when safe to publish,medium,1
+FR-08,FR,,Plans section describes future study and career plans,low,1
+FR-09,FR,,Contact section offers a safe contact method and a short privacy statement,high,1
+FR-10,FR,,Interval timer lets visitor set work / rest / rounds and start / pause / reset,medium,2
+NFR-01,NFR,,Layout works on 375 px wide screens without horizontal scrolling,high,1
+NFR-02,NFR,,Accessibility: alt text / keyboard navigation / sufficient contrast / timer announced via aria-live,high,2
+NFR-03,NFR,,Performance: each page loads in under 3 s on a normal connection / total weight under 1 MB,medium,2
+NFR-04,NFR,,Privacy and security: HTTPS only / no private data / no secrets in the repository / timer inputs validated,high,1
+NFR-05,NFR,,Usability: language can be changed in one click and the choice is remembered,medium,2
+NFR-06,NFR,,Maintainability: texts stored separately from markup in per-language files / no unused dependencies,medium,2
+US-01,US,FR-01,As a visitor I want to read the site in my language,high,1
+US-02,US,FR-04,As a recruiter I want to see the education quickly,high,1
+US-03,US,FR-06,As a visitor I want to learn about the owner's hobby and achievements,medium,1
+US-04,US,FR-09,As a visitor I want to contact the owner without exposing personal data,high,1
+US-05,US,FR-10,As a visitor I want to use a workout timer on the site,medium,2
+US-06,US,NFR-01,As a mobile user I want the site to be comfortable on my phone,high,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+AC-02,AC,US-01,"Given any main page, When I select KK or EN, Then the same page opens in that language",high,1
+AC-03,AC,US-02,"Given the home page, When I open the education section, Then KBTU, major and school are visible",high,1
+AC-04,AC,US-03,"Given the activities section, When I scroll, Then hobby and achievements are visible in the chosen language",medium,1
+AC-05,AC,US-04,"Given the contact section, When I read it, Then there is a contact method and no phone or home address",high,1
+AC-06,AC,US-05,"Given the timer, When I set 30 s work and 10 s rest and press Start, Then the countdown runs and Pause stops it",medium,2
+AC-07,AC,US-05,"Given the timer, When I enter an invalid value, Then a translated error message appears",medium,2
+AC-08,AC,US-06,"Given a 375 px wide screen, When I open any page, Then there is no horizontal scrolling",high,2
