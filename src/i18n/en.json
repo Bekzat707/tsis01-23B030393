@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "title": "Saparbek Bekzat — KBTU IT Student | Workout Portfolio",
+    "description": "Personal static portfolio of Saparbek Bekzat, KBTU Information Technology student, structured as a workout session with an interval timer."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "navLabel": "Main navigation",
+    "langLabel": "Language selection",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu"
+  },
+  "header": {
+    "brand": "23B030393",
+    "brandSub": "Workout Log",
+    "menu": "Menu"
+  },
+  "nav": {
+    "warmup": "Warm-up",
+    "mainSet": "Main set",
+    "accessorySet": "Accessory set",
+    "cooldown": "Cool-down"
+  },
+  "stages": {
+    "warmup": "01 · Warm-up",
+    "mainSet": "02 · Main Set",
+    "accessorySet": "03 · Accessory Set",
+    "cooldown": "04 · Cool-down"
+  },
+  "intro": {
+    "heading": "Saparbek Bekzat",
+    "lead": "KBTU student majoring in Information Technology (enrolled in 2023, 3rd year).",
+    "body": "This personal website is structured like a single workout session: warm-up with a brief introduction, main set with education and subjects, accessory set with sports activity, projects, and an interval timer, and cool-down with future plans, contact, and privacy.",
+    "ctaStart": "View Main Set",
+    "ctaTimer": "Open Interval Timer"
+  },
+  "education": {
+    "heading": "Education",
+    "universityLabel": "University",
+    "universityValue": "Kazakh-British Technical University (KBTU)",
+    "majorLabel": "Major",
+    "majorValue": "Information Technology",
+    "yearLabel": "Study year",
+    "yearValue": "Enrolled in 2023 (3rd year)",
+    "schoolLabel": "Previous school",
+    "schoolValue": "TODO: previous school (decision pending)"
+  },
+  "subjects": {
+    "heading": "Completed Subjects",
+    "todoNotice": "TODO: list of completed subjects and descriptions to be provided.",
+    "placeholderItem": "TODO: Subject names and 1-line descriptions will be added here."
+  },
+  "activities": {
+    "heading": "Activities & Interval Timer",
+    "hobbyTitle": "Training Hobby",
+    "hobbyText": "Workout and strength training — doing sports since age 7 and going to the gym 3 times a week.",
+    "achievementsTitle": "Achievements",
+    "achievementsText": "TODO: achievements list to be provided."
+  },
+  "timer": {
+    "heading": "Interval Timer",
+    "description": "Set your work, rest, and rounds to run a drift-free workout interval session.",
+    "workLabel": "Work (sec)",
+    "restLabel": "Rest (sec)",
+    "roundsLabel": "Rounds",
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "roundPrefix": "Round",
+    "phaseReady": "Ready",
+    "phaseWork": "Work",
+    "phaseRest": "Rest",
+    "phasePaused": "Paused",
+    "phaseDone": "Complete",
+    "announceStarted": "Workout started: Work, round {round} of {total}.",
+    "announceRest": "Rest phase, round {round} of {total}.",
+    "announceWork": "Work phase, round {round} of {total}.",
+    "announcePaused": "Timer paused.",
+    "announceResumed": "Timer resumed: {phase}, round {round} of {total}.",
+    "announceReset": "Timer reset to {seconds} seconds.",
+    "announceDone": "Workout complete! All {total} rounds finished.",
+    "errors": {
+      "invalidWork": "Enter a whole number of work seconds between 1 and 3600.",
+      "invalidRest": "Enter a whole number of rest seconds between 0 and 3600.",
+      "invalidRounds": "Enter a whole number of rounds between 1 and 99."
+    }
+  },
+  "projects": {
+    "heading": "Projects",
+    "cardTitle": "This personal portfolio website",
+    "cardBadge": "Current project",
+    "cardDesc": "A static personal website built with semantic HTML, CSS, and vanilla JavaScript featuring kk/ru/en localization and a workout interval timer.",
+    "cardMeta": "Stack: HTML · CSS · Vanilla JS · Static HTTPS"
+  },
+  "plans": {
+    "heading": "Future Plans",
+    "body": "My goal after university is to become a successful businessman or build a career in the IT field."
+  },
+  "contact": {
+    "heading": "Contact",
+    "body": "The safest way to reach me without exposing private contact details is Telegram:",
+    "telegramLabel": "Telegram: @nnnulllback"
+  },
+  "privacy": {
+    "heading": "Privacy Notice",
+    "body": "No phone number, home address, academic grades, or personal documents are published on this website. This is a static site that does not track visitors or collect personal data (only your selected language is saved locally in your browser)."
+  },
+  "footer": {
+    "text": "Saparbek Bekzat · Static HTML/CSS/JS site (HTTPS)"
+  }
+}

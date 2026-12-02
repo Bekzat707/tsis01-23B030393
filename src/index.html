@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Saparbek Bekzat — KBTU IT Student | Workout Portfolio</title>
+  <meta
+    name="description"
+    id="meta-description"
+    content="Personal static portfolio of Saparbek Bekzat, KBTU Information Technology student, structured as a workout session with an interval timer."
+  >
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#intro">
+        <span class="brand-id" data-i18n="header.brand">23B030393</span>
+        <span class="brand-sub" data-i18n="header.brandSub">Workout Log</span>
+      </a>
+
+      <nav
+        id="primary-nav"
+        class="primary-nav"
+        aria-label="Main navigation"
+        data-i18n-aria="a11y.navLabel"
+      >
+        <a href="#intro" data-i18n="nav.warmup">Warm-up</a>
+        <a href="#education" data-i18n="nav.mainSet">Main set</a>
+        <a href="#activities" data-i18n="nav.accessorySet">Accessory set</a>
+        <a href="#plans" data-i18n="nav.cooldown">Cool-down</a>
+      </nav>
+
+      <div class="header-controls">
+        <div
+          class="lang-switcher"
+          role="group"
+          aria-label="Language selection"
+          data-i18n-aria="a11y.langLabel"
+        >
+          <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn is-active" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          data-testid="menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+          data-i18n="header.menu"
+        >Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <!-- 01. Warm-up -->
+    <section id="intro" data-section="intro" class="card stage-card stage-warmup">
+      <p class="stage-badge" data-i18n="stages.warmup">01 · Warm-up</p>
+      <h1 data-i18n="intro.heading">Saparbek Bekzat</h1>
+      <p class="lead" data-i18n="intro.lead">
+        KBTU student majoring in Information Technology (enrolled in 2023, 3rd year).
+      </p>
+      <p class="body-copy" data-i18n="intro.body">
+        This personal website is structured like a single workout session: warm-up with a brief introduction, main set with education and subjects, accessory set with sports activity, projects, and an interval timer, and cool-down with future plans, contact, and privacy.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#education" data-i18n="intro.ctaStart">View Main Set</a>
+        <a class="btn btn-secondary" href="#interval-timer" data-i18n="intro.ctaTimer">Open Interval Timer</a>
+      </div>
+    </section>
+
+    <!-- 02. Main Set -->
+    <div class="stage-grid stage-two-col">
+      <section id="education" data-section="education" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.mainSet">02 · Main Set</p>
+        <h2 data-i18n="education.heading">Education</h2>
+        <dl class="info-list">
+          <div class="info-row">
+            <dt data-i18n="education.universityLabel">University</dt>
+            <dd data-i18n="education.universityValue">Kazakh-British Technical University (KBTU)</dd>
+          </div>
+          <div class="info-row">
+            <dt data-i18n="education.majorLabel">Major</dt>
+            <dd data-i18n="education.majorValue">Information Technology</dd>
+          </div>
+          <div class="info-row">
+            <dt data-i18n="education.yearLabel">Study year</dt>
+            <dd data-i18n="education.yearValue">Enrolled in 2023 (3rd year)</dd>
+          </div>
+          <div class="info-row">
+            <dt data-i18n="education.schoolLabel">Previous school</dt>
+            <dd class="todo-box" data-i18n="education.schoolValue">TODO: previous school (decision pending)</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="subjects" data-section="subjects" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.mainSet">02 · Main Set</p>
+        <h2 data-i18n="subjects.heading">Completed Subjects</h2>
+        <p class="todo-box" data-i18n="subjects.todoNotice">
+          TODO: list of completed subjects and descriptions to be provided.
+        </p>
+        <p class="muted-copy" data-i18n="subjects.placeholderItem">
+          TODO: Subject names and 1-line descriptions will be added here.
+        </p>
+      </section>
+    </div>
+
+    <!-- 03. Accessory Set -->
+    <div class="stage-grid stage-accessory">
+      <section id="activities" data-section="activities" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.accessorySet">03 · Accessory Set</p>
+        <h2 data-i18n="activities.heading">Activities &amp; Interval Timer</h2>
+
+        <div class="activity-columns">
+          <article class="sub-card">
+            <h3 data-i18n="activities.hobbyTitle">Training Hobby</h3>
+            <p data-i18n="activities.hobbyText">
+              Workout and strength training — doing sports since age 7 and going to the gym 3 times a week.
+            </p>
+          </article>
+
+          <article class="sub-card">
+            <h3 data-i18n="activities.achievementsTitle">Achievements</h3>
+            <p class="todo-box" data-i18n="activities.achievementsText">
+              TODO: achievements list to be provided.
+            </p>
+          </article>
+        </div>
+
+        <div id="interval-timer" class="timer-panel" role="region" aria-labelledby="timer-heading">
+          <div class="timer-header">
+            <h3 id="timer-heading" data-i18n="timer.heading">Interval Timer</h3>
+            <p class="muted-copy" data-i18n="timer.description">
+              Set your work, rest, and rounds to run a drift-free workout interval session.
+            </p>
+          </div>
+
+          <div class="timer-inputs">
+            <div class="field">
+              <label for="timer-work" data-i18n="timer.workLabel">Work (sec)</label>
+              <input id="timer-work" name="work" type="text" inputmode="numeric" value="30" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="timer-rest" data-i18n="timer.restLabel">Rest (sec)</label>
+              <input id="timer-rest" name="rest" type="text" inputmode="numeric" value="10" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="timer-rounds" data-i18n="timer.roundsLabel">Rounds</label>
+              <input id="timer-rounds" name="rounds" type="text" inputmode="numeric" value="4" autocomplete="off">
+            </div>
+          </div>
+
+          <p id="timer-error" class="timer-error" role="alert" hidden></p>
+
+          <div class="timer-readout" data-phase="ready">
+            <span id="timer-phase" class="phase-pill" data-i18n="timer.phaseReady">Ready</span>
+            <span id="timer-display" class="clock-display">00:30</span>
+            <span id="timer-round-display" class="round-display">Round 1 / 4</span>
+          </div>
+
+          <p id="timer-live" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+
+          <div class="timer-controls">
+            <button type="button" id="timer-start" class="btn btn-primary" data-i18n="timer.start">Start</button>
+            <button type="button" id="timer-pause" class="btn btn-secondary" data-i18n="timer.pause" disabled>Pause</button>
+            <button type="button" id="timer-reset" class="btn btn-ghost" data-i18n="timer.reset">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" data-section="projects" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.accessorySet">03 · Accessory Set</p>
+        <h2 data-i18n="projects.heading">Projects</h2>
+        <article class="project-card">
+          <div class="project-top">
+            <h3 data-i18n="projects.cardTitle">This personal portfolio website</h3>
+            <span class="project-badge" data-i18n="projects.cardBadge">Current project</span>
+          </div>
+          <p data-i18n="projects.cardDesc">
+            A static personal website built with semantic HTML, CSS, and vanilla JavaScript featuring kk/ru/en localization and a workout interval timer.
+          </p>
+          <p class="project-meta" data-i18n="projects.cardMeta">Stack: HTML · CSS · Vanilla JS · Static HTTPS</p>
+        </article>
+      </section>
+    </div>
+
+    <!-- 04. Cool-down -->
+    <div class="stage-grid stage-three-col">
+      <section id="plans" data-section="plans" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.cooldown">04 · Cool-down</p>
+        <h2 data-i18n="plans.heading">Future Plans</h2>
+        <p class="body-copy" data-i18n="plans.body">
+          My goal after university is to become a successful businessman or build a career in the IT field.
+        </p>
+      </section>
+
+      <section id="contact" data-section="contact" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.cooldown">04 · Cool-down</p>
+        <h2 data-i18n="contact.heading">Contact</h2>
+        <p class="body-copy" data-i18n="contact.body">
+          The safest way to reach me without exposing private contact details is Telegram:
+        </p>
+        <a
+          class="contact-link"
+          href="https://t.me/nnnulllback"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="contact.telegramLabel"
+        >Telegram: @nnnulllback</a>
+      </section>
+
+      <section id="privacy" data-section="privacy" class="card stage-card">
+        <p class="stage-badge" data-i18n="stages.cooldown">04 · Cool-down</p>
+        <h2 data-i18n="privacy.heading">Privacy Notice</h2>
+        <p class="body-copy" data-i18n="privacy.body">
+          No phone number, home address, academic grades, or personal documents are published on this website. This is a static site that does not track visitors or collect personal data (only your selected language is saved locally in your browser).
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.text">Saparbek Bekzat · Static HTML/CSS/JS site (HTTPS)</p>
+    </div>
+  </footer>
+</body>
+</html>
