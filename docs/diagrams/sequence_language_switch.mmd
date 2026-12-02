@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Visitor
+    participant Btn as "Button [data-testid='lang-ru']"
+    participant Loader as "JS i18n Loader (app.js)"
+    participant Json as "i18n/ru.json"
+    participant DOM as "DOM, html[lang] & title"
+    participant Storage as "localStorage (try/catch)"
+
+    Visitor->>Btn: Clicks RU button
+    Btn->>Loader: Dispatch language switch ("ru")
+    Loader->>Json: fetch("i18n/ru.json")
+    Json-->>Loader: Returns Russian translation strings
+    Loader->>DOM: Update translatable text nodes
+    Loader->>DOM: Set <html lang="ru">
+    Loader->>DOM: Update <title>
+    Loader->>Storage: setItem("lang", "ru") in try/catch
+    Storage-->>Loader: Saved (or silently ignored on error)
+    Loader-->>Visitor: Updated Russian UI displayed

@@ -1,0 +1,16 @@
+flowchart TD
+    Root["index.html (Single-Page Workout Portfolio)"]
+    Root --> WarmUp["Warm-up"]
+    Root --> MainSet["Main set"]
+    Root --> AccessorySet["Accessory set"]
+    Root --> CoolDown["Cool-down"]
+
+    WarmUp --> Intro["intro (data-section='intro')"]
+    MainSet --> Education["education (data-section='education')"]
+    MainSet --> Subjects["subjects (data-section='subjects')"]
+    AccessorySet --> Activities["activities (data-section='activities')"]
+    AccessorySet --> Projects["projects (data-section='projects')"]
+    AccessorySet --> Timer["Interval Timer (work / rest / rounds)"]
+    CoolDown --> Plans["plans (data-section='plans')"]
+    CoolDown --> Contact["contact (data-section='contact')"]
+    CoolDown --> Privacy["privacy (data-section='privacy')"]

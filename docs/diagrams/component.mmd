@@ -1,0 +1,16 @@
+flowchart LR
+    Hosting["InfinityFree Hosting (htdocs, HTTPS)"]
+    Hosting --> HTML["index.html"]
+    Hosting --> CSS["styles.css"]
+    Hosting --> JS["app.js"]
+    Hosting --> Locales["i18n JSON files (kk.json, ru.json, en.json)"]
+
+    HTML --> CSS
+    HTML --> JS
+    JS --> I18n["i18n Loader"]
+    JS --> Timer["Timer Module"]
+
+    I18n -->|fetch| Locales
+    I18n -->|read/write in try/catch| Storage["localStorage (language only)"]
+    I18n -->|updates DOM, html lang, title| HTML
+    Timer -->|updates phase, time, aria-live| HTML
