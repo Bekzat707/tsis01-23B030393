@@ -5,25 +5,25 @@ All UI and content texts will be stored in `src/i18n/kk.json`, `src/i18n/ru.json
 
 | item | kk | ru | en | source | owner | license / permission | classification |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `intro` (Warm-up: name, IT major, workout-session intro) | TODO | TODO | TODO | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
-| `education` (Main set: KBTU, Information Technology, enrolled 2023 / 3rd year, School No. 139 [TODO: confirm public/omit]) | TODO | TODO | TODO | Owner-provided profile | Saparbek Bekzat | Owner permission | public (`School No. 139`: TODO) |
-| `subjects` (Main set: 5–8 completed subjects + 1-line descriptions) | TODO | TODO | TODO | TODO (subject names needed) | Saparbek Bekzat | Owner permission | public |
-| `activities` (Accessory set: workout/training since age 7, gym 3x/week, District champion in [TODO: competition name]) | TODO | TODO | TODO | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
-| `projects` (Accessory set: "This portfolio website" as first project) | TODO | TODO | TODO | Owner-provided profile + repo | Saparbek Bekzat | Owner permission | public |
-| `plans` (Cool-down: become a successful businessman or work in IT) | TODO | TODO | TODO | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
-| `contact` (Cool-down: Telegram `@nnnulllback`) | TODO | TODO | TODO | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
-| `privacy statement` (Cool-down: no tracking, no PII collected, no phone/address/grades published) | TODO | TODO | TODO | Project policy | Saparbek Bekzat | Owner permission | public |
-| `images / icons / fonts` | — | — | — | TODO | TODO | TODO (log in `LICENSES.md` before use) | TODO (public only if licensed/permitted) |
+| `intro` (Warm-up: name, IT major, workout-session intro) | `i18n/kk.json` (`intro.*`) | `i18n/ru.json` (`intro.*`) | `i18n/en.json` (`intro.*`) | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
+| `education` (Main set: KBTU, Information Technology, enrolled 2023 / 3rd year, School No. 139) | `i18n/kk.json` (`education.*`) | `i18n/ru.json` (`education.*`) | `i18n/en.json` (`education.*`) | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
+| `subjects` (Main set: Algebra, Informatics, Physics + 1-line descriptions) | `i18n/kk.json` (`subjects.*`) | `i18n/ru.json` (`subjects.*`) | `i18n/en.json` (`subjects.*`) | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
+| `activities` (Accessory set: workout/training since age 7, gym 3x/week, District champion at Shymkent city competition "Spartak") | `i18n/kk.json` (`activities.*`, `timer.*`) | `i18n/ru.json` (`activities.*`, `timer.*`) | `i18n/en.json` (`activities.*`, `timer.*`) | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
+| `projects` (Accessory set: "This portfolio website" as first project) | `i18n/kk.json` (`projects.*`) | `i18n/ru.json` (`projects.*`) | `i18n/en.json` (`projects.*`) | Owner-provided profile + repo | Saparbek Bekzat | Owner permission | public |
+| `plans` (Cool-down: become a successful businessman or work in IT) | `i18n/kk.json` (`plans.*`) | `i18n/ru.json` (`plans.*`) | `i18n/en.json` (`plans.*`) | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
+| `contact` (Cool-down: Telegram `@nnnulllback`) | `i18n/kk.json` (`contact.*`) | `i18n/ru.json` (`contact.*`) | `i18n/en.json` (`contact.*`) | Owner-provided profile | Saparbek Bekzat | Owner permission | public |
+| `privacy statement` (Cool-down: no tracking, no PII collected, no phone/address/grades published) | `i18n/kk.json` (`privacy.*`) | `i18n/ru.json` (`privacy.*`) | `i18n/en.json` (`privacy.*`) | Project policy | Saparbek Bekzat | Owner permission | public |
+| `images / icons / fonts` | — | — | — | None used (system fonts only) | — | N/A (`TODO` if any external media is added later) | omitted (none used) |
 
 ## Public / private / omitted
 | Personal detail | Value / status | Classification | Reason |
 | --- | --- | --- | --- |
 | Major at KBTU | Information Technology | public | Core academic focus relevant to visitors and recruiters (`FR-04`, `US-02`). |
 | Study year | Enrolled in 2023 (3rd year) | public | Shows current academic stage without exposing private records (`FR-04`). |
-| Previous high school | School No. 139 | TODO (public or omitted) | Include as `public` only if it supports the academic story (`AC-03` expects school if included); otherwise mark `omitted`. |
-| Completed subjects | 5–8 subjects + 1-line descriptions (`TODO`) | public | Demonstrates coursework scope without revealing grades (`FR-05`). |
+| Previous high school | School No. 139 | public | Included as public academic background supporting the owner's profile (`FR-04`, `AC-03`). |
+| Completed subjects | Algebra, Informatics, Physics + 1-line descriptions | public | Demonstrates coursework scope without revealing grades (`FR-05`). |
 | Hobby | Workout / training (sports since age 7, gym 3x/week) | public | Central to the site's workout-session concept and personal profile (`FR-06`). |
-| Achievements | District champion in `[TODO: competition name]` | public | Safe public athletic highlight once the competition name is provided (`FR-06`, `AC-04`). |
+| Achievements | District champion at the Shymkent city competition "Spartak" | public | Safe public athletic highlight (`FR-06`, `AC-04`). |
 | Projects | "This portfolio website" (first project) | public | Safe public work sample (`FR-07`). |
 | Future plans | Become a successful businessman or work in IT | public | Shares study and career direction (`FR-08`). |
 | Contact method | Telegram `@nnnulllback` | public | Enables contact without publishing phone number or address (`FR-09`, `AC-05`). |
@@ -36,15 +36,15 @@ All UI and content texts will be stored in `src/i18n/kk.json`, `src/i18n/ru.json
 
 ## Permissions
 - **Owner-authored content:** Text and code created by Saparbek Bekzat are published with owner permission.
-- **External assets (`images / icons / fonts`):** `TODO` — no third-party images, icons, or fonts are included yet; any added asset must have an explicit free/open license or written permission recorded in [LICENSES.md](../LICENSES.md).
+- **External assets (`images / icons / fonts`):** None used (system fonts only); if any external asset is added later, its license/permission must be recorded in [LICENSES.md](../LICENSES.md) (`TODO` only if media is added).
 - **Rule for AI-generated and translated text:** I must review every `kk`, `ru`, and `en` text myself before publishing to verify accuracy, grammar, and cultural/tone fit, and to ensure no facts are invented.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 | Risk | Likelihood | Impact | Mitigation |
 | --- | --- | --- | --- |
 | **Oversharing** (accidentally publishing phone, address, grades, documents, or IDs) | Medium | High | Keep private/omitted items strictly out of `src/` and `docs/`, use `@nnnulllback` only for contact, and audit commits before pushing. |
-| **Copyright** (using unlicensed images, icons, or fonts) | Medium | Medium | Avoid unverified assets; use only self-created or properly licensed assets (`TODO`) and log every source and license in `LICENSES.md`. |
-| **False claims** (exaggerated subjects, projects, or unverified achievement details) | Medium | High | Publish only verified facts from owner data, mark missing items (`subjects`, competition name) as `TODO`, and list only "This portfolio website" as a project. |
+| **Copyright** (using unlicensed images, icons, or fonts) | Low | Medium | Avoid unverified assets (currently system fonts only); log source and license in `LICENSES.md` before adding any media (`TODO` if media is added). |
+| **False claims** (exaggerated subjects, projects, or unverified achievement details) | Medium | High | Publish only owner-verified facts (Algebra, Informatics, Physics, "Spartak" achievement, and "This portfolio website"). |
 | **Bias or errors in AI-generated text** (mistranslations in `kk`/`ru`/`en` or hallucinated wording) | High | Medium | Apply the mandatory owner review rule: manually check every `kk`, `ru`, and `en` string before publishing. |
 | **Account security** (compromised GitHub or InfinityFree credentials, leaked tokens, HTTP downgrade) | Low | High | Enable 2FA on GitHub, use strong unique passwords, never commit tokens/credentials to the public repo, and serve InfinityFree only over HTTPS. |
 

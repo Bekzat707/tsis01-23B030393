@@ -43,19 +43,20 @@
     "yearLabel": "Study year",
     "yearValue": "Enrolled in 2023 (3rd year)",
     "schoolLabel": "Previous school",
-    "schoolValue": "TODO: previous school (decision pending)"
+    "schoolValue": "School No. 139"
   },
   "subjects": {
     "heading": "Completed Subjects",
-    "todoNotice": "TODO: list of completed subjects and descriptions to be provided.",
-    "placeholderItem": "TODO: Subject names and 1-line descriptions will be added here."
+    "item1": "Algebra: equations, functions and mathematical reasoning.",
+    "item2": "Informatics: fundamentals of computing, algorithms and programming.",
+    "item3": "Physics: the basic laws of nature and how to apply them to problems."
   },
   "activities": {
     "heading": "Activities & Interval Timer",
     "hobbyTitle": "Training Hobby",
     "hobbyText": "Workout and strength training — doing sports since age 7 and going to the gym 3 times a week.",
     "achievementsTitle": "Achievements",
-    "achievementsText": "TODO: achievements list to be provided."
+    "achievementsText": "District champion at the Shymkent city competition \"Spartak\"."
   },
   "timer": {
     "heading": "Interval Timer",

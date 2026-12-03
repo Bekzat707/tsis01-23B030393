@@ -8,10 +8,13 @@ stage: planning
 ## Prompt summary
 Asked the agent to create Mermaid diagrams (sitemap, language-switch sequence, component), desktop and mobile
 ASCII wireframes and docs/03_design.md with architecture, navigation, i18n mechanism, storage approach,
-accessibility notes, two design decisions (D1, D2) with trade-offs and a requirement traceability table.
+accessibility notes, design decisions with trade-offs and a requirement traceability table. A second follow-up
+prompt asked the agent to add the missing design decision D2.
 
 ## Exact prompt
-⚠️ Read AGENTS.md, README.md, docs/01_requirements.md, docs/02_content_privacy.md and docs/requirements.csv.
+### Prompt 1 (as sent)
+```
+Read AGENTS.md, README.md, docs/01_requirements.md, docs/02_content_privacy.md and docs/requirements.csv.
 
 Create the design documents for the static personal website (workout-session concept, kk/ru/en, interval timer).
 Do not write any website code. Do not change any file except the ones listed below.
@@ -30,16 +33,23 @@ Do not write any website code. Do not change any file except the ones listed bel
    accessibility notes for the timer, and a table that maps requirement IDs (FR/NFR/US/AC from requirements.csv) to
    design elements. Include exactly these design decisions with trade-offs:
    D1: single-page layout with anchored sections vs multi-page.
-  
+
 
 Do not invent facts. Write in English. Keep it concise.
+```
+
+### Prompt 2 (follow-up)
+```
 Read docs/03_design.md. It must contain at least two documented design decisions with trade-offs.
 Add decision D2: translations stored in JSON files (i18n/kk.json, ru.json, en.json) fetched at runtime
 vs inline translated text in HTML. For each option give advantages, disadvantages, the chosen option and why.
 Do not change anything else in the file and do not touch any other file.
+```
 
 ## Complete response
-⚠️ Error: API error (attempt 1): UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 0a985990-9362-4974-924a-8e43755e2634-65-2010)
+### Response to prompt 1
+~~~~
+Error: API error (attempt 1): UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 0a985990-9362-4974-924a-8e43755e2634-65-2010)
 
 Error: API error (attempt 2): UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 0a985990-9362-4974-924a-8e43755e2634-66-2010)
 
@@ -61,6 +71,10 @@ Created the design diagrams/wireframes and updated [docs/03_design.md](file:///U
 - **[docs/diagrams/component.mmd](file:///Users/bekzatsaparbekov/Documents/tsis01-23B030393/docs/diagrams/component.mmd):** Mermaid `flowchart LR` linking InfinityFree HTTPS hosting (`htdocs`), `index.html`, `styles.css`, `app.js` (i18n loader + timer module), `i18n/{kk,ru,en}.json`, and `localStorage`.
 - **[docs/diagrams/wireframe_desktop.md](file:///Users/bekzatsaparbekov/Documents/tsis01-23B030393/docs/diagrams/wireframe_desktop.md)** & **[docs/diagrams/wireframe_mobile.md](file:///Users/bekzatsaparbekov/Documents/tsis01-23B030393/docs/diagrams/wireframe_mobile.md):** Low-fidelity ASCII wireframes for desktop (`>= 1024 px`) and `375 px` mobile layout (with `data-testid="menu"` drawer, language buttons, workout sections, timer, and footer).
 - **[docs/03_design.md](file:///Users/bekzatsaparbekov/Documents/tsis01-23B030393/docs/03_design.md):** Documented architecture, desktop/mobile navigation, i18n switching, `localStorage` (`lang` only, `try/catch`), interval timer accessibility (`aria-live="polite"`, labels, `aria-describedby` errors, keyboard/contrast), design decision **D1** (single-page layout with anchored sections vs multi-page), and a traceability table covering all 30 IDs from [docs/requirements.csv](file:///Users/bekzatsaparbekov/Documents/tsis01-23B030393/docs/requirements.csv) (`Missing in 03_design.md: []`).
+~~~~
+
+### Response to prompt 2
+~~~~
 Analyzed 03_design.md:L1-82
 Edited 03_design.md
 
@@ -71,19 +85,21 @@ Ran verify git diff on docs/03_design.md
 Added decision **D2** under `## Design decisions and trade-offs` in [docs/03_design.md](file:///Users/bekzatsaparbekov/Documents/tsis01-23B030393/docs/03_design.md) without modifying anything else in the file or touching any other files.
 
 - **D2** compares **Option A** (runtime-fetched JSON files `i18n/kk.json`, `ru.json`, `en.json`) vs **Option B** (inline translated text in HTML), listing advantages, disadvantages, and selecting **Option A** to satisfy `NFR-06`, keep `index.html` small and maintainable, and simplify `kk`/`ru`/`en` review (with local testing already using `python3 -m http.server`).
+~~~~
 
 ## Output used
-Used the five files in docs/diagrams/ and docs/03_design.md after review.
+Used the five files in docs/diagrams/ (sitemap.mmd, sequence_language_switch.mmd, component.mmd,
+wireframe_desktop.md, wireframe_mobile.md) and docs/03_design.md, including decisions D1 and D2.
 
 ## Problems found
-- "503 UNAVAILABLE: No capacity available for model gemini-4-hydrogen-high" occurred twice; the agent retried and finished.
-- The agent's summary mentioned only decision D1 although two decisions (D1 and D2) were requested. ⚠️ [D2 шынымен жоқ болса қалдырыңыз; болса, осы жолды өшіріңіз]
-- ⚠️ Mermaid 
+- "503 UNAVAILABLE: No capacity available for model gemini-4-hydrogen-high" occurred twice for prompt 1 and once for prompt 2; the agent retried automatically and finished each time.
+- The first prompt as sent was missing the line for design decision D2 (copy/paste error), so the agent documented only D1. The design file therefore had only one decision, while the assignment requires at least two. This was found by reading the agent's summary.
 
 ## Changes made
-- ⚠️ nothing 
+- Sent a follow-up prompt (prompt 2) to add decision D2 with trade-offs to docs/03_design.md.
+- No manual edits to the diagrams or to docs/03_design.md.
 
 ## Verification sources
-- mermaid.live (diagram syntax check) ⚠️
-- docs/requirements.csv (traceability table, agent's check "Missing in 03_design.md: []")
-- TSIS #01 Submission Guide (diagram and design-decision requirements)
+- Agent's own check of the traceability table against docs/requirements.csv ("Missing in 03_design.md: []")
+- Agent's git diff on docs/03_design.md after the follow-up prompt
+- TSIS #01 Submission Guide and lesson slides (Task #03: diagrams in editable Mermaid/PlantUML source, at least two design decisions with trade-offs)
