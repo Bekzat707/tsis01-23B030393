@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Bekzat707/tsis01-23B030393
+Vibe platform project: VS Code + Antigravity (local IDE workflow; source in GitHub repository)

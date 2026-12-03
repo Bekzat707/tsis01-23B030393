@@ -15,17 +15,17 @@ Pure static frontend hosted in InfinityFree `htdocs` over HTTPS (`NFR-03`, `NFR-
 - `src/styles.css`: mobile-first responsive CSS (flexbox/grid), `375 px`-safe layout with no horizontal overflow (`NFR-01`), accessible focus rings, and sufficient color contrast (`NFR-02`).
 - `src/app.js`: vanilla JS organizing two small modules:
   1. **i18n Loader:** fetches `i18n/{kk,ru,en}.json`, hydrates DOM text and `aria-*` labels, updates `<html lang>` and `<title>`, and persists language choice.
-  2. **Interval Timer Module:** placed in the **Accessory set** stage; manages work/rest/rounds inputs, integer bounds validation (`NFR-04`, `AC-07`), countdown state (`Start` / `Pause` / `Reset`, `FR-10`, `AC-06`), and live phase updates.
+  2. **Interval Timer Module:** placed inside the `activities` section (**Accessory set** stage); manages work/rest/rounds inputs, integer bounds validation (`NFR-04`, `AC-07`), countdown state (`Start` / `Pause` / `Reset`, `FR-10`, `AC-06`), and live phase updates.
 - `src/i18n/{kk,ru,en}.json`: separated UI and content dictionaries (`NFR-06`).
 
 ### Page sections (`data-section` mapping)
 | Workout stage | `data-section` | Purpose |
 | --- | --- | --- |
 | Warm-up | `intro` | Short owner intro and session-style overview (`FR-03`) |
-| Main set | `education` | KBTU, Information Technology, enrolled 2023 (3rd year), high school per content policy (`FR-04`) |
-| Main set | `subjects` | 5–8 completed subjects with 1-line descriptions (`FR-05`) |
-| Accessory set | `activities` | Training hobby (since age 7, gym 3x/week) and achievement (`FR-06`) |
-| Accessory set | `projects` | Safe public project list ("This portfolio website") (`FR-07`) + **Interval Timer** (`FR-10`) |
+| Main set | `education` | KBTU, Information Technology, enrolled 2023 (3rd year), School No. 139 (`FR-04`) |
+| Main set | `subjects` | 3 completed subjects (Algebra, Informatics, Physics) with 1-line descriptions (`FR-05`) |
+| Accessory set | `activities` | Training hobby (since age 7, gym 3x/week), Spartak achievement (`FR-06`) + **Interval Timer** (`FR-10`) |
+| Accessory set | `projects` | Safe public project list ("This personal portfolio website") (`FR-07`) |
 | Cool-down | `plans` | Future study/career plans in business or IT (`FR-08`) |
 | Cool-down | `contact` | Public Telegram `@nnnulllback` link (`FR-09`, `AC-05`) |
 | Cool-down | `privacy` | Short privacy notice: no tracking, phone, address, grades, or PII (`FR-09`, `NFR-04`) |
@@ -64,7 +64,7 @@ Pure static frontend hosted in InfinityFree `htdocs` over HTTPS (`NFR-03`, `NFR-
   - **Chosen option & why:** **Option A (runtime-fetched JSON files)** because `NFR-06` explicitly requires texts to be stored separately from markup in per-language files, it keeps `index.html` small and easy to review before publishing, and local testing already uses a static HTTP server (`python3 -m http.server`).
 
 ## Reused components
-- None (`TODO`: if any open-license icon set or font is adopted during implementation, record its source, owner, and license in [LICENSES.md](../LICENSES.md)).
+- None — all markup, styles, and scripts are self-authored in vanilla HTML/CSS/JS using system fonts only (see [LICENSES.md](../LICENSES.md)).
 
 ## Requirements-to-design mapping
 Traceability from [requirements.csv](requirements.csv) to design elements:
@@ -75,7 +75,7 @@ Traceability from [requirements.csv](requirements.csv) to design elements:
 | `FR-02`, `AC-01`, `AC-02` | i18n loader updating `[data-i18n]` DOM nodes, `<html lang>`, and `<title>` |
 | `FR-03` | Warm-up `data-section="intro"` + workout-stage `<nav>` links |
 | `FR-04`, `US-02`, `AC-03` | Main set `data-section="education"` displaying KBTU, major, year, and school |
-| `FR-05` | Main set `data-section="subjects"` listing 5–8 subjects with 1-line descriptions |
+| `FR-05` | Main set `data-section="subjects"` listing completed subjects (Algebra, Informatics, Physics) with 1-line descriptions |
 | `FR-06`, `US-03`, `AC-04` | Accessory set `data-section="activities"` displaying training hobby and achievements |
 | `FR-07` | Accessory set `data-section="projects"` listing safe public projects |
 | `FR-08` | Cool-down `data-section="plans"` describing future business/IT plans |

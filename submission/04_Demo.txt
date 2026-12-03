@@ -1,4 +1,4 @@
-URL: https://
+URL: https://23b030393.freedev.app
 Commit: v1.0
 Test credentials: see submission form / not required
-Known limitations:
+Known limitations: Static site with no backend contact form (Telegram @nnnulllback used instead); language persistence uses browser localStorage (falls back to English if blocked); requires HTTP/HTTPS server for i18n JSON fetch (not file://).

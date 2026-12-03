@@ -11,6 +11,12 @@
     rounds: { min: 1, max: 99 }
   };
 
+  const FALLBACK_TIMER_ERRORS = {
+    invalidWork: "Enter a whole number of work seconds between 1 and 3600.",
+    invalidRest: "Enter a whole number of rest seconds between 0 and 3600.",
+    invalidRounds: "Enter a whole number of rounds between 1 and 99."
+  };
+
   const localeCache = Object.create(null);
   let currentLang = DEFAULT_LANG;
   let currentDict = null;
@@ -142,7 +148,10 @@
     pauseBtn.disabled = timerState.status !== "running";
 
     if (timerState.activeErrorKey) {
-      errorEl.textContent = t(`timer.errors.${timerState.activeErrorKey}`);
+      errorEl.textContent =
+        t(`timer.errors.${timerState.activeErrorKey}`) ||
+        FALLBACK_TIMER_ERRORS[timerState.activeErrorKey] ||
+        "";
       errorEl.hidden = false;
     } else {
       errorEl.textContent = "";

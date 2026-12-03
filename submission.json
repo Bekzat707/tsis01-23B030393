@@ -5,13 +5,16 @@
   "site_url": "https://23b030393.freedev.app",
   "repo_url": "https://github.com/Bekzat707/tsis01-23B030393",
   "release_tag": "v1.0",
-  "vibe_platform": "Vscode",
-  "vibe_project_url": "",
+  "vibe_platform": "VS Code + Antigravity",
+  "vibe_project_url": "N/A (local IDE workflow; source hosted in repo_url)",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Static site with no backend or server-side contact form (contact is via Telegram @nnnulllback).",
+    "Language preference uses browser localStorage and falls back to English if storage is blocked or i18n JSON cannot be fetched (e.g. file://)."
+  ]
 }

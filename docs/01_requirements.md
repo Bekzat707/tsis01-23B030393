@@ -89,5 +89,5 @@ Prioritized directly from the `priority` and `iteration` columns in [requirement
 | AC-07 | AC | US-05 | Invalid timer input displays translated error message | medium | 2 |
 
 ## Changes after teacher checkpoints
-TODO: fill after Checkpoint #01
+No teacher supervision checkpoint feedback has been recorded yet (see [08_checkpoints.md](08_checkpoints.md)). After each checkpoint, record any scope/requirement adjustments here.
 

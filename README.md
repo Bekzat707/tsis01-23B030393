@@ -8,8 +8,8 @@
 
 ## Links
 - **Repository:** https://github.com/Bekzat707/tsis01-23B030393
-- **Live site (InfinityFree, HTTPS):** TODO (filled after deployment)
-- **Vibe platform:** TODO (filled after deployment)
+- **Live site (InfinityFree, HTTPS):** https://23b030393.freedev.app
+- **Vibe platform:** VS Code + Antigravity (local AI-assisted workflow; no cloud vibe URL)
 
 ## Scope
 A static personal website for a KBTU student structured like a single workout session, built with HTML, CSS, and vanilla JavaScript (no backend, no frameworks) in Kazakh (`kk`), Russian (`ru`), and English (`en`), hosted on InfinityFree (`htdocs`, HTTPS only).
@@ -40,7 +40,7 @@ Then open `http://localhost:8000` in your browser.
 - `submission.json` — structured submission metadata (student info, URLs, release tag, languages).
 - `src/` — static website source files (`index.html`, CSS, JS, `i18n/` JSON locales, assets) deployed to `htdocs`.
 - `docs/` — project documentation (`01_requirements.md`–`08_checkpoints.md`), `requirements.csv`, `tests.csv`, `diagrams/`, and `evidence/`.
-- `ai/` — AI workflow exchange logs (`exchange-01.md`–`exchange-06.md`).
+- `ai/` — AI workflow exchange logs (`exchange-01.md`–`exchange-10.md`).
 - `submission/` — final submission links and delivery notes (`02_Source.txt`, `04_Demo.txt`, `README.md`).
 
 > This repository is public. Never commit passwords, tokens, test logins or private data.

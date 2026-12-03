@@ -1,0 +1,38 @@
+Read AGENTS.md, README.md, docs/01_requirements.md, docs/02_content_privacy.md, docs/03_design.md,
+docs/requirements.csv and the diagrams in docs/diagrams/. Follow them exactly.
+
+Build the first working version of the static personal website inside src/ (it will be uploaded to InfinityFree htdocs).
+Stack: HTML, CSS, vanilla JavaScript only. No frameworks, no build step, no npm dependencies, no external CDN
+(use system fonts), no http:// resources.
+
+FILES: src/index.html, src/styles.css, src/app.js, src/i18n/kk.json, src/i18n/ru.json, src/i18n/en.json.
+
+LAYOUT (single page, workout-session concept per docs/03_design.md): sections with data-section attributes:
+intro, education, subjects, activities, projects, plans, contact, privacy. Include the interval timer in the
+activities section (work seconds, rest seconds, rounds; Start/Pause/Reset; input validation with translated
+error messages; aria-live announcements; keyboard operable; use timestamps to avoid drift).
+
+LANGUAGES: Kazakh (kk), Russian (ru), English (en). All visible text, labels, buttons, validation messages,
+<title> and meta description come from i18n/*.json. Language buttons on the page:
+<button data-testid="lang-kk">KK</button>, data-testid="lang-ru", data-testid="lang-en".
+If a mobile menu hides them, the menu toggle has data-testid="menu". Switching language updates <html lang>,
+<title>, text, and saves the choice in localStorage inside try/catch; default language en if nothing saved.
+
+TECHNICAL RULES: <meta charset="utf-8">, viewport meta, meaningful <title>, semantic HTML (header, nav, main,
+section, footer), alt text on every image (use no images for now), no horizontal scroll at 375 px,
+visible keyboard focus, sufficient contrast, responsive layout (desktop and mobile).
+
+CONTENT (use ONLY these facts, in all 3 languages, anything else must be a clearly visible TODO placeholder):
+- Name: Saparbek Bekzat. KBTU student, major: Information Technology, enrolled in 2023 (3rd year).
+- Previous school: TODO (decision pending).
+- Subjects: TODO (list to be provided).
+- Hobby: workout/training, doing sports since age 7, gym 3 times a week.
+- Achievements: TODO (to be provided).
+- Projects: "This personal portfolio website" (current project).
+- Plans: become a successful businessman or work in the IT field.
+- Contact: Telegram https://t.me/nnnulllback. Short privacy statement: no phone, address, grades or documents are published,
+  and the site does not collect visitor data.
+Do not invent any facts, achievements, projects, images or licenses.
+
+OUTPUT: show the file tree first, then create all files. Do not modify files outside src/. After creating,
+tell me how to run it locally (python3 -m http.server 8000 --directory src) and list any TODO placeholders.
