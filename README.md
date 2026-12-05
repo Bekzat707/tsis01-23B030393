@@ -3,7 +3,7 @@
 ## Student
 - **ID:** 23B030393
 - **Name:** Saparbek Bekzat
-- **Group:** Thursday 14-17
+- **Group:** Thu, 14 - 17
 - **University:** KBTU
 
 ## Links

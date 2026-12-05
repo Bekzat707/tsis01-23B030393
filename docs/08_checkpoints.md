@@ -15,8 +15,8 @@
 - **Status:** Pending teacher sign-off (`TODO`: record date and teacher feedback).
 
 ## 04 Quality
-- **Scope checked:** `docs/04_testing.md`, `docs/tests.csv`, `docs/05_ai_review.md`, automated checks, and independent peer testing.
-- **Status:** Pending teacher sign-off (`TODO`: record date and teacher feedback after peer testing is completed).
+- **Scope checked:** `docs/04_testing.md`, `docs/tests.csv` (`T-01`–`T-15` PASS), `docs/05_ai_review.md`, automated checks, and independent peer testing (`docs/evidence/peer-test-01.png`, `peer-test-02.png`).
+- **Status:** Pending teacher sign-off (`TODO`: record date and teacher feedback; all 15 tests and peer review are completed).
 
 ## 05 Launch
 - **Scope checked:** Final InfinityFree HTTPS release (`v1.0`), `docs/06_deployment.md`, `docs/07_reflection.md`, `submission/`.
