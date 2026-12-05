@@ -24,17 +24,17 @@
 | [data-section="education"]        |
 | - KBTU, Information Technology    |
 | - Enrolled 2023 (3rd year)        |
-| - Previous school (per policy)    |
+| - School No. 139                  |
 |-----------------------------------|
 | [data-section="subjects"]         |
-| - Subject 1: 1-line description   |
-| - Subject 2: 1-line description   |
-| - ...                             |
+| - Algebra: 1-line description     |
+| - Informatics: 1-line description |
+| - Physics: 1-line description     |
 +-----------------------------------+
 | == ACCESSORY SET ==               |
 | [data-section="activities"]       |
 | - Workout/gym 3x/week (age 7+)    |
-| - Achievement                     |
+| - Spartak district champion       |
 |-----------------------------------|
 | [data-section="projects"]         |
 | - This portfolio website          |

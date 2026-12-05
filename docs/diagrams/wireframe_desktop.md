@@ -16,17 +16,17 @@
 | == MAIN SET ==                                                                   |
 | +------------------------------------+  +--------------------------------------+ |
 | | [data-section="education"]         |  | [data-section="subjects"]            | |
-| | - KBTU, Information Technology     |  | - Completed Subject 1 (1-line desc)  | |
-| | - Enrolled 2023 (3rd year)         |  | - Completed Subject 2 (1-line desc)  | |
-| | - High school (per content policy) |  | - ... (5-8 subjects)                 | |
+| | - KBTU, Information Technology     |  | - Algebra (1-line desc)              | |
+| | - Enrolled 2023 (3rd year)         |  | - Informatics (1-line desc)          | |
+| | - School No. 139                   |  | - Physics (1-line desc)              | |
 | +------------------------------------+  +--------------------------------------+ |
 |                                                                                  |
 | == ACCESSORY SET ==                                                              |
 | +------------------------------------+  +--------------------------------------+ |
 | | [data-section="activities"]        |  | [data-section="projects"]            | |
-| | - Training hobby (since age 7,     |  | - This portfolio website             | |
-| |   gym 3x/week)                     |  |   (safe public link)                 | |
-| | - Achievements (district champion) |  |                                      | |
+| | - Training hobby (since age 7,     |  | - This personal portfolio website    | |
+| |   gym 3x/week)                     |  |   (Current project)                  | |
+| | - Spartak district champion        |  |                                      | |
 | +------------------------------------+  +--------------------------------------+ |
 |                                                                                  |
 | +------------------------------------------------------------------------------+ |
